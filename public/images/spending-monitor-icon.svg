@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="smBg" x1="40" y1="40" x2="472" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#292019" />
+      <stop offset="100%" stop-color="#14100D" />
+    </linearGradient>
+    <linearGradient id="smAmber" x1="120" y1="140" x2="392" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="smClasp" x1="296" y1="228" x2="396" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Android Launcher Squircle -->
+  <rect x="32" y="32" width="448" height="448" rx="104" fill="url(#smBg)" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="4" />
+
+  <!-- Subtle Radial Glow -->
+  <circle cx="256" cy="256" r="144" fill="#F59E0B" opacity="0.08" />
+
+  <!-- Wallet Back Flap -->
+  <path
+    d="M148 164 C148 144.118 164.118 128 184 128 L332 128 C349.673 128 364 142.327 364 160 L364 184 L148 184 Z"
+    fill="#D97706"
+    opacity="0.7"
+  />
+
+  <!-- Wallet Body -->
+  <rect x="128" y="164" width="248" height="208" rx="36" fill="#1B1511" stroke="url(#smAmber)" stroke-width="10" />
+
+  <!-- Spending Bars Inside Wallet -->
+  <rect x="166" y="294" width="24" height="40" rx="10" fill="#F59E0B" opacity="0.55" />
+  <rect x="206" y="264" width="24" height="70" rx="10" fill="#F59E0B" opacity="0.75" />
+  <rect x="246" y="232" width="24" height="102" rx="10" fill="url(#smAmber)" />
+
+  <!-- Wallet Clasp / Notification Pill -->
+  <rect x="292" y="232" width="96" height="68" rx="22" fill="#2A201A" stroke="url(#smClasp)" stroke-width="8" />
+  <circle cx="328" cy="266" r="12" fill="#FCD34D" />
+
+  <!-- Notification Alert Badge -->
+  <circle cx="376" cy="148" r="24" fill="#EA580C" stroke="#14100D" stroke-width="6" />
+  <circle cx="376" cy="148" r="8" fill="#FEF3C7" />
+</svg>
