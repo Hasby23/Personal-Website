@@ -18,27 +18,24 @@ export interface PersonalInfo {
 }
 
 export const personalInfo: PersonalInfo = {
-  name: 'Alex Morgan',
-  role: 'Full-Stack Developer',
-  tagline: 'Crafting warm, fast, and thoughtful web experiences.',
+  name: 'Hasby',
+  role: 'Android Developer',
+  tagline: 'I Like Making Android App',
   about:
-    'I am a software developer who enjoys building clean, reliable web applications from front to back. I care deeply about intuitive user interfaces, maintainable architecture, and shipping products that solve real problems.',
+    'I am an android developer who enjoys building clean, reliable applications from front to back. I care deeply about intuitive user interfaces, maintainable architecture, and shipping products that solve real problems.',
   avatarUrl: '/images/avatar-placeholder.svg',
-  email: 'alex.morgan@example.com',
+  email: 'firsthasby@gmail.com',
   githubUrl: 'https://github.com/Hasby23',
-  linkedinUrl: 'https://linkedin.com/in/yourusername',
+  linkedinUrl: 'https://linkedin.com/in/muhammad-ridha-hasbyallah-281718252',
 };
 
 export const skills: string[] = [
   'Kotlin',
   'Android',
   'Jetpack Compose',
-  'Room Database',
   'Python',
   'CNN / Deep Learning',
-  'Jupyter Notebook',
   'HTML & CSS',
-  'Git & GitHub',
 ];
 
 export const projects: Project[] = [
@@ -73,5 +70,13 @@ export const projects: Project[] = [
       'Image classification project using a Convolutional Neural Network (CNN) to distinguish between kemangi (basil) and seledri (celery) leaves.',
     image: '/images/project-4.svg',
     githubUrl: 'https://github.com/Hasby23/Leaf_Classification',
+  },
+  {
+    id: 'personal-website',
+    title: 'Personal Website',
+    description:
+      'Responsive personal portfolio website built with React, TypeScript, Vite, and Tailwind CSS featuring a warm amber dark/light theme and GitHub project showcase.',
+    image: '/images/project-5.svg',
+    githubUrl: 'https://github.com/Hasby23/Personal-Website',
   },
 ];

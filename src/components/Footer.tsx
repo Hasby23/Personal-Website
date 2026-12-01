@@ -24,11 +24,11 @@ export function Footer({ info }: FooterProps) {
       <div className="mx-auto flex max-w-5xl flex-col items-start justify-between gap-8 px-6 sm:flex-row sm:items-center">
         <div>
           <h2 className="text-xl font-bold tracking-tight text-[#29201B] dark:text-[#F5EFE6]">
-            Get in Touch
+            Contact Me
           </h2>
-          <p className="mt-1 text-sm text-[#6B584C] dark:text-[#B8A89A]">
+          {/* <p className="mt-1 text-sm text-[#6B584C] dark:text-[#B8A89A]">
             Feel free to reach out for collaborations or just a friendly hello.
-          </p>
+          </p> */}
         </div>
 
         <div className="flex flex-wrap items-center gap-3">
